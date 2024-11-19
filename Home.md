@@ -7,7 +7,7 @@ Welcome to the flexoki-nvim wiki!
 
 If you have problems with the highlight groups, you may need to set [fzf-colors](https://github.com/ibhagwan/fzf-lua?tab=readme-ov-file#fzf-colors).
 
-For exmaple, this works well with light theme: 
+For example, this works well with light theme: 
 
 ```lua
 fzf_colors = {
